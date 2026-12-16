@@ -5,7 +5,7 @@
 <!-- YAML
 added: v22.5.0
 changes:
-  - version: REPLACEME
+  - version: v26.15.1
     pr-url: https://github.com/nodejs/node/pull/67654
     description: SQLite is now stable.
   - version: v25.7.0

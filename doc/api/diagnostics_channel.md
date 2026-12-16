@@ -2070,7 +2070,7 @@ statement, since both are still in use while the event is being delivered; see
 #### libuv Thread Pool
 
 <!-- YAML
-added: REPLACEME
+added: v26.15.1
 -->
 
 > Stability: 1 - Experimental

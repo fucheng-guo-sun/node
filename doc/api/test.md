@@ -5115,7 +5115,7 @@ the second attempt is `1`, and so on. This property is useful in conjunction wit
 ### `context.tags`
 
 <!-- YAML
-added: REPLACEME
+added: v26.15.1
 -->
 
 > Stability: 1.0 - Early development
@@ -5129,7 +5129,7 @@ suite has no tags. See [Test tags][].
 ### `context.workerId`
 
 <!-- YAML
-added: REPLACEME
+added: v26.15.1
 -->
 
 * Type: {number|undefined}

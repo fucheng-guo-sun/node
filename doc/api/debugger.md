@@ -236,7 +236,7 @@ debug>
 added:
   - v26.1.0
 changes:
-  - version: REPLACEME
+  - version: v26.15.1
     pr-url: https://github.com/nodejs/node/pull/67201
     description: Add `--pid <pid>` and `--host <host>`/`--port <port>` to probe a process that's
         already running. The report now includes a top-level `target` field to describe what was

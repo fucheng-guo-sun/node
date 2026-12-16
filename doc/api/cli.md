@@ -505,7 +505,7 @@ This flag cannot be combined with `--test`, `--watch`, `--watch-path`,
 ### `--bench-gc=mode`
 
 <!-- YAML
-added: REPLACEME
+added: v26.15.1
 -->
 
 > Stability: 1 - Experimental

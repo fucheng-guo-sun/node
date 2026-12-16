@@ -500,7 +500,7 @@ Alias for `suite()`.
 ## `doNotOptimize(value)`
 
 <!-- YAML
-added: REPLACEME
+added: v26.15.1
 -->
 
 * `value` {any} A value produced by measured work.

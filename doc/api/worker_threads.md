@@ -1066,7 +1066,7 @@ Node.js-specific [`'close'` event][].
 
 <!-- YAML
 added: v10.5.0
-deprecated: REPLACEME
+deprecated: v27.0.0-alpha.0.5.0
 -->
 
 > Stability: 0 - Deprecated. See [DEP0217][].
@@ -1984,9 +1984,7 @@ w.on('online', async () => {
 ### `worker.startHeapProfile([options])`
 
 <!-- YAML
-added:
-  - v24.9.0
-  - v22.20.0
+added: v24.9.0
 -->
 
 * `options` {Object}
